@@ -472,8 +472,14 @@ section {
 }
 
 .section-img{  
-  height: 200px;
-  width: 200px;
+  height: auto;
+  width: 220px;
+}
+.section-img img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #d7dde5;
 }
 
 .section-img:hover{
