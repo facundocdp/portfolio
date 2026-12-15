@@ -245,6 +245,11 @@ hr {
     background-attachment: fixed;
   }
 }
+@media (min-width: 1200px) {
+  #hero {
+    padding-left: 300px;
+  }
+}
 @media (max-width: 768px) {
   #hero h1 {
     font-size: 28px;
@@ -962,4 +967,81 @@ li .language{
 
 li .blog{
   list-style: none;
+}
+
+/*--------------------------------------------------------------
+# Availability, skills list, experience and CV actions
+--------------------------------------------------------------*/
+#hero p.hero-availability {
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.45;
+  max-width: 42rem;
+  margin: 0.25rem 0 0;
+}
+
+.skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  column-count: 2;
+  column-gap: 2rem;
+}
+
+.skill-list li {
+  margin-bottom: 0.65rem;
+  break-inside: avoid;
+}
+
+.about .content ul.job-tasks {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin: 0.75rem 0 0;
+  display: block;
+}
+
+.about .content ul.job-tasks strong {
+  margin-right: 0;
+}
+
+.about .content ul.job-tasks li {
+  display: list-item;
+  margin-bottom: 0.45rem;
+}
+
+.job-entry + .job-entry {
+  margin-top: 2rem;
+}
+
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.cv-actions a {
+  display: inline-block;
+  background: #149ddd;
+  color: #fff;
+  border-radius: 4px;
+  padding: 0.45rem 0.9rem;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cv-actions a:hover {
+  background: #1280b5;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  #hero p.hero-availability {
+    font-size: 15px;
+    padding: 0 1.25rem;
+  }
+
+  .skill-list {
+    column-count: 1;
+  }
 }
