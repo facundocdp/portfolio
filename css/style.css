@@ -385,6 +385,14 @@ section {
   flex: box;
 }
 
+/* Official UNLC wordmark is wide. Same 70px height cap and link slot as the Mercado Libre logo. */
+.job-entry a img.unlc-logo {
+  max-width: 240px;
+  width: auto;
+  height: auto;
+  padding: 10px 0;
+}
+
 .img-skills:hover{
   transition: all ease-in-out 0.2s;
   -webkit-transform:scale(1.25);
