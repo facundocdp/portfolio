@@ -311,12 +311,12 @@ section {
   list-style: none;
   padding: 0;
 }
-.about .content ul li {
+.about .content ul:not(.job-tasks) li {
   margin-bottom: 20px;
   display: flex;
   align-items: center;
 }
-.about .content ul strong {
+.about .content ul:not(.job-tasks) strong {
   margin-right: 10px;
 }
 .about .content ul i {
@@ -1001,11 +1001,13 @@ li .blog{
 }
 
 .about .content ul.job-tasks strong {
-  margin-right: 0;
+  display: inline;
+  margin: 0;
 }
 
 .about .content ul.job-tasks li {
   display: list-item;
+  align-items: stretch;
   margin-bottom: 0.45rem;
 }
 
